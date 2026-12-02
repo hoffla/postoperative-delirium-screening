@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+outputs/
+restricted/
+*.pkl
+*.sav
+.Rhistory
+.RData
+
+.idea/
+.cache/
+.ruff_cache/
+*~
+.DS_Store
